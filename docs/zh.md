@@ -2,7 +2,7 @@
 
 [下载唯一的完整版 ZIP](https://github.com/wolegequwangge/GNM-to-MetaHuman/raw/refs/heads/main/dist/face_motion-0.2.1.zip) · [校验值](../dist/SHA256SUMS) · [测试范围](testing.md) · [English](../README.md)
 
-![输入、GNM 拟合、MetaHuman 结果、控制器投影和五条曲线](preview.png)
+![输入、GNM 拟合、MetaHuman 结果、控制器投影和五条曲线](preview.webp)
 
 演示输入为 Google LLC（GNM Team）使用 Veo 生成的[合成人物](https://github.com/google/GNM/blob/7f9126625a6d22b625c8645f2a6a956ede1d5006/gnm/prediction/fitter/sample_data/README.md)，已缩放并与渲染结果合成，适用 [Apache 2.0](GNM-LICENSE.txt)。最右侧是 Epic 控制板的离线投影。Blender 中提供的是烘焙网格和可编辑曲线。
 

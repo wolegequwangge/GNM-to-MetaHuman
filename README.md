@@ -4,7 +4,7 @@ Fit a short monocular video to **one MetaHuman identity and editable facial anim
 
 [**Download Face Motion 0.2.1**](https://github.com/wolegequwangge/GNM-to-MetaHuman/raw/refs/heads/main/dist/face_motion-0.2.1.zip) · [SHA-256](dist/SHA256SUMS) · [中文说明](docs/zh.md) · [Test procedure](docs/testing.md)
 
-![Synthetic input, GNM fit, fitted MetaHuman, control board and five synchronized raw curves](docs/preview.png)
+![Synthetic input, GNM fit, fitted MetaHuman, control board and five synchronized raw curves](docs/preview.webp)
 
 *Google Veo synthetic sample from Google LLC (GNM Team), resized and composited with our renders. The face board is an offline projection of Epic's MetaHuman Control Rig. The Blender extension displays a mesh and F-curves. [Sample and credits](#credits)*
 
