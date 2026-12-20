@@ -1,0 +1,14 @@
+schema_version = "1.0.0"
+id = "face_motion"
+version = "0.2.0"
+name = "Face Motion"
+tagline = "Fit a face from video and edit MetaHuman expression curves"
+maintainer = "wolegequwangge"
+type = "add-on"
+tags = ["Animation", "Import-Export"]
+blender_version_min = "4.5.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Read videos and store the local runtime, DNA and animation"
+network = "Download runtime dependencies and verified models during setup"

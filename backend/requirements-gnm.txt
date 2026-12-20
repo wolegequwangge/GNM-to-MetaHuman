@@ -1,0 +1,9 @@
+# Resolve independently of the PyTorch environment.
+jax[cuda12]==0.6.2
+numpy==2.2.6
+chex==0.1.90
+optax==0.2.9
+ai-edge-litert==2.5.0
+tensorflow==2.22.0
+opencv-python==5.1.0.95
+imageio-ffmpeg==0.8.2
