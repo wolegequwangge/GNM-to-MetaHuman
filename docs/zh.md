@@ -6,6 +6,12 @@
 
 演示输入为 Google LLC（GNM Team）使用 Veo 生成的[合成人物](https://github.com/google/GNM/blob/7f9126625a6d22b625c8645f2a6a956ede1d5006/gnm/prediction/fitter/sample_data/README.md)，已缩放并与渲染结果合成，适用 [Apache 2.0](GNM-LICENSE.txt)。最右侧是 Epic 控制板的离线投影。Blender 中提供的是烘焙网格和可编辑曲线。
 
+## 致谢
+
+感谢 [Google GNM 团队](https://github.com/google/GNM) 分享头部模型、面部追踪工具和 Video Fitter，让我们能从单目视频中重建面部表演。
+
+感谢 [Epic Games](https://www.unrealengine.com/ue-on-github) 在 Unreal Engine、MetaHuman 和 [OpenRigLogic](https://github.com/EpicGames/OpenRigLogic) 上的工作。借助他们的面部绑定系统和 DNA 工具，我们能将这段表演转成可编辑的 MetaHuman 动画。
+
 ## 能拿到什么
 
 - Google GNM 提供单目视频追踪和时序几何。每段视频拟合一个中性身份。

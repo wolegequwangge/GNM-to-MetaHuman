@@ -8,6 +8,12 @@ Fit a short monocular video to **one MetaHuman identity and editable facial anim
 
 *Google Veo synthetic sample from Google LLC (GNM Team), resized and composited with our renders. The face board is an offline projection of Epic's MetaHuman Control Rig. The Blender extension displays a mesh and F-curves. [Sample and credits](#credits)*
 
+## Acknowledgements
+
+Thank you to the [Google GNM team](https://github.com/google/GNM) for sharing the head model, tracking tools and Video Fitter we use to reconstruct facial performances.
+
+Thanks to [Epic Games](https://www.unrealengine.com/ue-on-github) for Unreal Engine, MetaHuman and [OpenRigLogic](https://github.com/EpicGames/OpenRigLogic). Their work on facial rigs and DNA makes it possible to turn those performances into editable MetaHuman animation.
+
 ## What the solver does
 
 1. **Track the video.** [Google GNM](https://github.com/google/GNM) GLR Small tracks 729 landmarks. GMR initializes five frames. Google's JAX Video Fitter estimates the shared identity, expression, camera and pose.
