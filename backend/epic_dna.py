@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Thin interface to Epic OpenRigLogic 5.9, including the official DNA reader and writer."""
 
 import os, sys

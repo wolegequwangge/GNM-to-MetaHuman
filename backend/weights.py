@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Pinned files from Google's public Hugging Face repositories."""
 
 import hashlib

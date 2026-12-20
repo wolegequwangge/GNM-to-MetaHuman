@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Convert the GNM result to head-local geometry for the fixed MetaHuman rig."""
 
 import numpy as np

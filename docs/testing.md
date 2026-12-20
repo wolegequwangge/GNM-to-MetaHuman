@@ -18,7 +18,7 @@ Use a trusted, prepared runtime and the original 100-frame Google GNM synthetic 
 export BLENDER_USER_RESOURCES="$(mktemp -d)"
 sample="$HOME/.local/share/face-motion/v1/.gnm/gnm/prediction/fitter/sample_data/video/set_03/clip_01.mp4"
 blender --background --factory-startup --offline-mode --threads 1 --python-exit-code 1 \
-  --python tests/blender_video.py -- dist/face_motion-0.2.0.zip "$sample" ./face-motion-test
+  --python tests/blender_video.py -- dist/face_motion-0.2.1.zip "$sample" ./face-motion-test
 ```
 
 The script verifies 6,000 Google fitter steps, the generated DNA digest, 100 shape keys, 251 Raw curves, 7 pose channels, all world-space vertices on every frame and a CSV round trip. It saves a .blend file and verification.json. The thresholds of 0.001 mm for world positions and 1e-6 for exported control values test numerical transfer to Blender. They do not measure how closely the reconstructed person matches a real person.

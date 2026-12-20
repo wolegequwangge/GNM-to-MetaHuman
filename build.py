@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Build the single Blender extension from the checked-in source allowlist."""
 
 from pathlib import Path
@@ -15,7 +16,9 @@ def build():
     target.parent.mkdir(exist_ok=True)
     files = {p.name: p for p in SRC.glob("*.py")}
     files["blender_manifest.toml"] = SRC / "blender_manifest.toml"
-    files["LICENSE"] = ROOT / "LICENSE"
+    files["LICENSE"] = SRC / "LICENSE"
+    files["backend/LICENSE"] = ROOT / "LICENSE"
+    files["LICENSING.md"] = ROOT / "LICENSING.md"
     for pattern in ("*.py", "requirements-*.txt"):
         for p in (ROOT / "backend").glob(pattern):
             files["backend/" + p.name] = p

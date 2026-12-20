@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Linux job-local CPU guard. Does not touch system settings."""
 
 import argparse, ctypes, fcntl, os, signal, subprocess, sys, time

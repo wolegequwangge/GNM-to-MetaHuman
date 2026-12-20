@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Geometric targets in the neutral MetaHuman head frame. All positions in mm."""
 
 import json

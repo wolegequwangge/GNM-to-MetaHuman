@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """UE 5.9 closest-point maps for lower LODs and secondary face meshes."""
 
 import struct

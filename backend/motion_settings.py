@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Named retargeting parameters. Distances in the MetaHuman rig frame use mm."""
 
 from dataclasses import dataclass, replace

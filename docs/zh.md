@@ -1,6 +1,6 @@
 # Face Motion · 从视频到 MetaHuman 面部动画
 
-[下载唯一的完整版 ZIP](https://github.com/wolegequwangge/GNM-to-MetaHuman/raw/refs/heads/main/dist/face_motion-0.2.0.zip) · [校验值](../dist/SHA256SUMS) · [测试范围](testing.md) · [English](../README.md)
+[下载唯一的完整版 ZIP](https://github.com/wolegequwangge/GNM-to-MetaHuman/raw/refs/heads/main/dist/face_motion-0.2.1.zip) · [校验值](../dist/SHA256SUMS) · [测试范围](testing.md) · [English](../README.md)
 
 ![输入、GNM 拟合、MetaHuman 结果、控制器投影和五条曲线](preview.png)
 
@@ -31,4 +31,4 @@
 
 单个运行目录只允许一个后台任务。温控默认 68°C 暂停、降至 64°C 继续、74°C 中止。任务采用低占空比，首次编译和求解较慢。重新点安装可以重试 Google 权重下载。出现错误请提供脱敏日志、系统、显卡及 Blender 版本，勿上传个人视频、账号令牌或受限资产。
 
-本项目代码采用 [GPL-3.0-or-later](../LICENSE)。外部软件、模型和资产各自适用原有条款。完整来源见[英文说明](../README.md#credits)。
+独立求解器、安装器和项目文档采用 [MIT + NO CLAUDE（MITNC-1.0）](../LICENSE)，排除 Anthropic 及条款列明的关联方，允许其他合规用户商用。调用 Blender API 的插件部分继续使用 [GPL-3.0-or-later](../face_motion/LICENSE)。详见[许可范围及旧版本说明](../LICENSING.md)。外部软件、模型和资产各自适用原有条款。完整来源见[英文说明](../README.md#credits)。

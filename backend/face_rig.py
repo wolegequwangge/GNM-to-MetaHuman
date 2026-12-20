@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Epic 5.9 facial evaluation in PyTorch. Neutral head/neck pose, LOD0."""
 
 import numpy as np

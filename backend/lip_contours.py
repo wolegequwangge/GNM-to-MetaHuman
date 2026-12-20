@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Estimate mouth contact from GNM GLR detections, in source pixel coordinates."""
 
 import torch

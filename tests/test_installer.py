@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Offline tests. None of these tests require Blender, CUDA, or network access."""
 
 import hashlib
@@ -88,9 +89,27 @@ class Package(unittest.TestCase):
                 self.assertNotIn("..", Path(file).parts)
                 self.assertFalse(Path(file).is_absolute())
                 self.assertTrue(
-                    file in ["LICENSE", "blender_manifest.toml"] or file.endswith((".py", ".txt"))
+                    file in ["LICENSE", "backend/LICENSE", "LICENSING.md", "blender_manifest.toml"]
+                    or file.endswith((".py", ".txt"))
                 )
-                base = (
-                    ROOT if file == "LICENSE" or file.startswith("backend/") else ROOT / "face_motion"
-                )
-                self.assertEqual((base / file).read_bytes(), z.read(file))
+                if file == "backend/LICENSE":
+                    expected = ROOT / "LICENSE"
+                elif file == "LICENSING.md" or file.startswith("backend/"):
+                    expected = ROOT / file
+                else:
+                    expected = ROOT / "face_motion" / file
+                self.assertEqual(expected.read_bytes(), z.read(file))
+
+    def test_license_boundaries(self):
+        import tomllib
+
+        manifest = tomllib.loads((ROOT / "face_motion/blender_manifest.toml").read_text())
+        self.assertEqual(manifest["license"], ["SPDX:GPL-3.0-or-later"])
+        with zipfile.ZipFile(ROOT / "dist" / f"face_motion-{manifest['version']}.zip") as z:
+            self.assertIn(b"GNU GENERAL PUBLIC LICENSE", z.read("LICENSE"))
+            self.assertIn(b"MIT + NO CLAUDE", z.read("backend/LICENSE"))
+            for file in z.namelist():
+                if file.endswith(".py"):
+                    license_id = "LicenseRef-MITNC-1.0" if file.startswith("backend/") else "GPL-3.0-or-later"
+                    header = f"# SPDX-License-Identifier: {license_id}"
+                    self.assertEqual(z.read(file).decode().splitlines()[0], header)

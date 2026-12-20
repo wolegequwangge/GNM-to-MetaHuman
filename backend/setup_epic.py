@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Stage unmodified UE GitDependencies files, by name, outside the source tree."""
 
 from pathlib import Path

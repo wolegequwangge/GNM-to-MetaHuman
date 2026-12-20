@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Low-duty GLR video tracking and sparse GMR warm start. Run with cool_run.py."""
 
 from pathlib import Path

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 numpy==2.4.4
 scipy==1.16.3
 libigl==2.6.3

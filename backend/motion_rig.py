@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Batched PSD, FK and skinning for editable raw controls."""
 
 import torch

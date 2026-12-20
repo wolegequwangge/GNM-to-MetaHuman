@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Local backend for Face Motion. Run via the guarded launcher on this workstation."""
 
 import argparse, csv, json, hashlib, subprocess, sys

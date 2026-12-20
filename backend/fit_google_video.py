@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Run Google's unmodified video fitter on the same GLR and GMR capture as solve_motion."""
 
 from pathlib import Path

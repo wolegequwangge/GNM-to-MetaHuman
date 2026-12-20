@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Prepare a user-owned runtime. No changes to Blender Python or to system packages."""
 
 import argparse

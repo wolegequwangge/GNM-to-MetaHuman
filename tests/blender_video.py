@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Exercise the full Blender operators from a real movie to an independently saved scene."""
 
 import bpy, sys, os, time, csv, json, hashlib

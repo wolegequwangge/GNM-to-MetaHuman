@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Export A's neutral identity, with original RigLogic, bind and LOD data."""
 
 from pathlib import Path

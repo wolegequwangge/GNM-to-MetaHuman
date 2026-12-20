@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Fixed template correspondences and evaluation in centimetres. No photo labels in fitting."""
 
 from pathlib import Path

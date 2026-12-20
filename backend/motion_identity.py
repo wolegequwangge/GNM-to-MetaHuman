@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """One fixed DNA per clip, fitted to its shared neutral GNM identity."""
 
 import json

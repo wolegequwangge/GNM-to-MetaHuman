@@ -2,7 +2,7 @@
 
 Fit a short monocular video to **one MetaHuman identity and editable facial animation** in Blender. The solver writes a face DNA file, head motion, and 251 raw control channels. Play the baked mesh, edit curves in the Graph Editor, then rebake.
 
-[**Download Face Motion 0.2.0**](https://github.com/wolegequwangge/GNM-to-MetaHuman/raw/refs/heads/main/dist/face_motion-0.2.0.zip) · [SHA-256](dist/SHA256SUMS) · [中文说明](docs/zh.md) · [Test procedure](docs/testing.md)
+[**Download Face Motion 0.2.1**](https://github.com/wolegequwangge/GNM-to-MetaHuman/raw/refs/heads/main/dist/face_motion-0.2.1.zip) · [SHA-256](dist/SHA256SUMS) · [中文说明](docs/zh.md) · [Test procedure](docs/testing.md)
 
 ![Synthetic input, GNM fit, fitted MetaHuman, control board and five synchronized raw curves](docs/preview.png)
 
@@ -50,7 +50,7 @@ Setup and solving run in external processes. The default runtime is `~/.local/sh
 
 ## Credits
 
-This independent project is not affiliated with Google or Epic Games. Project code is [GPL-3.0-or-later](LICENSE). The extension archive contains our code and dependency specifications. Third-party software, models and assets remain subject to their respective terms. No Unreal Engine source, Epic PCA files, template DNA, model weights, or private captures are in the archive.
+This independent project is not affiliated with Google or Epic Games. The standalone solver, installer and project docs use [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). The Blender Python add-on remains [GPL-3.0-or-later](face_motion/LICENSE). See the [license map](LICENSING.md) for the exact scope and earlier releases. The extension archive contains our code and dependency specifications. Third-party software, models and assets remain subject to their respective terms. No Unreal Engine source, Epic PCA files, template DNA, model weights, or private captures are in the archive.
 
 - [Google GNM](https://github.com/google/GNM), [GNM Head](https://huggingface.co/google/gnm-v4), [GLR](https://huggingface.co/google/glr-v4), [GMR](https://huggingface.co/google/gmr-v4).
 - Preview input from [Google LLC (GNM Team), synthetic clip set 02](https://github.com/google/GNM/blob/7f9126625a6d22b625c8645f2a6a956ede1d5006/gnm/prediction/fitter/sample_data/README.md), [Apache 2.0](docs/GNM-LICENSE.txt). The face board uses an approximate reverse projection of GUI values for visualization.

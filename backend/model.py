@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Differentiable Epic LOD0 identity model. Distances in cm."""
 
 import json
